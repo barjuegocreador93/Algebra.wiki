@@ -1,4 +1,4 @@
-Con `#include "polinomy.h" ` Podrás operar múltiples expresiones algebraicasde esta forma:
+Con `#include "polinomy.h" ` Podrás operar múltiples expresiones algebraicas de esta forma:
 
 `polinomy a, b, c; `
 Esto crea las variables de tipo polinomio!
