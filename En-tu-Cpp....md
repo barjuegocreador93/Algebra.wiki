@@ -28,7 +28,11 @@ es:
  `c.der("x");`
  `c.print();`
 
-
+## elevar un polinomio!
+para suvir de grado a un polinomio solos e necesita de `.pow_(double)`
+si tengo x y quiero elevarlo a la 3:
+`a.getMonomy(1,"x",1);`
+`a.pow_(3)`
 
 
 
