@@ -8,11 +8,11 @@ Esto crea las variables de tipo polinomio!
 Al tomar la variable y y escribir `.getMonomy(double,string,double) ` podemos crear un monomio donde su parte numeral es el primer double, la parte literal o de variable es string, y por ultimo el exponente de dicha variable!
 
 ## Si quiero expreasar: x al cuadrado es simple: 
-` b.getMonomy(1,"x",2); 
+`b.getMonomy(1,"x",2); `
 
 
 ## para realizar operaciones como: 
- (x ala 3 + x ala 2) entre 2x ala 6 `
+ (x ala 3 + x ala 2) entre 2x ala 6
 
 es: 
  `a.getMonomy(1,"x",3);`
