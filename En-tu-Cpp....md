@@ -35,6 +35,7 @@ si tengo x y quiero elevarlo a la 3:
 `a.getMonomy(1,"x",1);`
 `a.pow_(3)`
 
-
-
+## Racionales
+Si tenemos una variable x ala 3/2, hacemos:
+`a.getMonomy(1,"x",frac(3,2));`
 
