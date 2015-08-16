@@ -1,4 +1,4 @@
-# Crear variables:
+# Crear variables: [ejemplo](https://github.com/barjuegocreador93/Algebra/blob/master/main.cpp)
 Con `#include "polinomy.h" ` Podrás operar múltiples expresiones algebraicas de esta forma:
 
 `polinomy a, b, c; `
@@ -38,4 +38,3 @@ si tengo x y quiero elevarlo a la 3:
 ## Racionales
 Si tenemos una variable x ala 3/2, hacemos:
 `a.getMonomy(1,"x",frac(3,2));`
-
